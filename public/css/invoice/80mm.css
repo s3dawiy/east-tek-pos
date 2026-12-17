@@ -1,0 +1,193 @@
+.invoice-page-wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    direction: rtl;
+}
+
+.pos {
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.3rem;
+    font-family: 'DejaVu Sans', Lato, Arial, sans-serif !important;
+    width: 80mm;
+    margin: 0 auto;
+    padding: 5mm;
+    color: #000;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.pos__item--header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 5mm;
+}
+
+.pos__item--header img {
+    max-width: 60%;
+    margin-bottom: 3mm;
+}
+
+.pos__item--header__title {
+    margin-bottom: 2mm;
+}
+
+.pos__item--header__title h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.pos__item--header__title p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.pos__item--header__info {
+    width: 100%;
+    text-align: center;
+    border-bottom: 1px dashed #666;
+    padding-bottom: 2mm;
+    margin-bottom: 2mm;
+}
+
+.pos__item--header__info p {
+    margin: 1px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.pos__item--header__info p span {
+    font-weight: bold;
+}
+
+.pos__item--body__content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 2mm;
+}
+
+.pos__item--body__content table thead {
+    border-bottom: 1.5px solid #000;
+}
+
+.pos__item--body__content table thead tr th {
+    padding: 2mm 0;
+    text-align: center;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.pos__item--body__content table thead tr th:first-child {
+    text-align: right;
+}
+
+.pos__item--body__content table thead tr th:last-child {
+    text-align: left;
+}
+
+.pos__item--body__content table tbody tr {
+    border-bottom: 1px dashed #ccc;
+}
+
+.pos__item--body__content table tbody tr td {
+    padding: 2mm 0;
+    text-align: center;
+    vertical-align: top;
+}
+
+.pos__item--body__content table tbody tr td:first-child {
+    text-align: right;
+}
+
+.pos__item--body__content table tbody tr td:last-child {
+    text-align: left;
+}
+
+.pos__item--body__content .summary-table {
+    width: 100%;
+    margin-top: 2mm;
+    border-top: 1px solid #000;
+    padding-top: 2mm;
+}
+
+.pos__item--body__content .summary-table tr td {
+    padding: 1mm 0;
+    font-size: 13px;
+}
+
+.pos__item--body__content .summary-table tr td:last-child {
+    text-align: left;
+    font-weight: bold;
+}
+
+.pos__item--body__content .summary-table tr.grand-total td {
+    font-size: 16px;
+    font-weight: 900;
+    border-top: 2px double #000;
+    padding-top: 2mm;
+}
+
+.pos__item--footer {
+    margin-top: 5mm;
+    padding-top: 3mm;
+    border-top: 1px dashed #666;
+    text-align: center;
+}
+
+.pos__item--footer .shipment-address {
+    font-size: 11px;
+    margin-bottom: 3mm;
+}
+
+.pos__item--footer .barcode,
+.pos__item--footer .qr {
+    display: flex;
+    justify-content: center;
+    margin: 4mm 0;
+}
+
+.pos__item--footer .barcode img,
+.pos__item--footer .qr img {
+    width: 40mm !important;
+    height: 40mm !important;
+}
+
+.pos__item--footer .thanks {
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 2mm;
+}
+
+.pos.ltr {
+    direction: ltr;
+}
+
+.pos.ltr .pos__item--body__content table thead tr th:first-child {
+    text-align: left;
+}
+
+.pos.ltr .pos__item--body__content table thead tr th:last-child {
+    text-align: right;
+}
+
+.pos.ltr .pos__item--body__content table tbody tr td:first-child {
+    text-align: left;
+}
+
+.pos.ltr .pos__item--body__content table tbody tr td:last-child {
+    text-align: right;
+}
+
+.pos.ltr .summary-table tr td:last-child {
+    text-align: right;
+}
+
+.dashed-separator {
+    border-top: 1px dashed #666;
+    margin: 3mm 0;
+}
